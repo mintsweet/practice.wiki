@@ -1,4 +1,3 @@
 - 快速入门
-
-  - [快速开始](/mintsweet/practice/quick_start.md)
+  - [快速开始](/mintsweet/practice/快速开始.md)
   
